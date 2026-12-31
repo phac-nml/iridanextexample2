@@ -25,6 +25,7 @@ lint:
     - report_comment
   files_exist:
     - CODE_OF_CONDUCT.md
+    - docs/CONTRIBUTING.md
     - assets/nf-core-iridanextexample2_logo_light.png
     - docs/images/nf-core-iridanextexample2_logo_light.png
     - docs/images/nf-core-iridanextexample2_logo_dark.png
