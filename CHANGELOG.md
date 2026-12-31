@@ -7,7 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Fixed inconsistency in version number for pipeline between `nextflow.config` and git tag.
+- Fixed inconsistency in version number for pipeline between `nextflow.config` and git tag. [PR 23](https://github.com/phac-nml/iridanextexample2/pull/23)
+
+### Updated
+
+- Updated GitHub Actions/Workflows to the latest from the nf-core template. [PR 23](https://github.com/phac-nml/iridanextexample2/pull/23)
 
 ## [0.1.4] - 2026-10-30
 
