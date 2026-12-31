@@ -15,6 +15,7 @@ lint:
     - .github/workflows/branch.yml
     - assets/email_template.txt
     - docs/README.md
+    - .prettierignore
   nextflow_config:
     - custom_config
     - manifest.name
